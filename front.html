@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+
+    <style>
+      .container {
+        max-width: 400px;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        margin: auto;
+        margin-top: 40px;
+        font-family: Arial, sans-serif;
+      }
+
+      .searchContainer {
+        margin: 20px 0;
+      }
+
+      .inputField {
+        padding: 10px;
+        width: 70%;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+      }
+
+      #searchBtn {
+        padding: 10px;
+        background: #007bff;
+        color: white;
+        border: none;
+        cursor: pointer;
+        border-radius: 5px;
+      }
+
+      #weatherContainer {
+        display: none;
+      }
+
+      #errorMessage {
+        color: red;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Weather App</h1>
+
+      <div class="searchContainer">
+        <input
+          class="inputField"
+          id="cityField"
+          placeholder="Enter city name..."
+          type="text"
+        />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div id="weatherContainer">
+        <h2 id="cityName"></h2>
+        <p id="temperature"></p>
+        <p id="condition"></p>
+        <p id="windSpeed"></p>
+      </div>
+
+      <p id="errorMessage"></p>
+    </div>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>
